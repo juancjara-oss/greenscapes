@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="720" height="720">
+  <defs><linearGradient id="v" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B3DF5"/><stop offset="1" stop-color="#FF4F9A"/></linearGradient></defs>
+  <rect width="720" height="720" fill="#fff"/>
+  <circle cx="360" cy="285" r="215" fill="url(#v)"/>
+  <text x="345" y="350" text-anchor="middle" font-family="Poppins,Montserrat,Arial,sans-serif" font-weight="700" font-size="210" letter-spacing="-8" fill="#fff">sc</text>
+  <path d="M470 330L470 440L498 414L520 462L544 452L522 404L560 400Z" fill="#fff" stroke="#5B3DF5" stroke-width="10" stroke-linejoin="round"/>
+  <text x="360" y="580" text-anchor="middle" font-family="Poppins,Montserrat,Arial,sans-serif" font-weight="700" font-size="76" fill="#1B1340">smartsite creative</text>
+</svg>
