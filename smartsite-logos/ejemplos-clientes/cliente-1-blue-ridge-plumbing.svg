@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="720" height="720">
+  <rect width="720" height="720" fill="#fff"/>
+  <path d="M360 70L520 160V340L360 430L200 340V160Z" fill="#12355B" stroke="#12355B" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M225 330L305 215L345 270L400 190L495 330Z" fill="#1E5A94"/>
+  <path d="M360 120C360 120 315 180 315 212C315 237 335 255 360 255C385 255 405 237 405 212C405 180 360 120 360 120Z" fill="#38BDF8"/>
+  <text x="360" y="525" text-anchor="middle" font-family="Poppins,Montserrat,Arial,sans-serif" font-weight="800" font-size="82" letter-spacing="3" fill="#12355B">BLUE RIDGE</text>
+  <text x="360" y="580" text-anchor="middle" font-family="Poppins,Montserrat,Arial,sans-serif" font-weight="600" font-size="34" letter-spacing="6" fill="#F59E0B">PLUMBING &amp; HEATING</text>
+</svg>
