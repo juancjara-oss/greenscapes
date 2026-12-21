@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="720" height="720">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1F3A"/><stop offset="1" stop-color="#0E9AA7"/></linearGradient></defs>
+  <rect width="720" height="720" fill="#fff"/>
+  <rect x="180" y="90" width="360" height="360" rx="80" fill="url(#g)"/>
+  <path d="M452 212C452 172 270 172 270 232C270 292 452 268 452 332C452 392 270 392 270 352" fill="none" stroke="#fff" stroke-width="42" stroke-linecap="round"/>
+  <circle cx="498" cy="142" r="20" fill="#B6F04A"/>
+  <text x="360" y="565" text-anchor="middle" font-family="Poppins,Montserrat,Arial,sans-serif" font-weight="700" font-size="86" fill="#0B1F3A">smartsite</text>
+  <text x="360" y="625" text-anchor="middle" font-family="Poppins,Montserrat,Arial,sans-serif" font-weight="500" font-size="34" letter-spacing="14" fill="#0E9AA7">CREATIVE</text>
+</svg>
